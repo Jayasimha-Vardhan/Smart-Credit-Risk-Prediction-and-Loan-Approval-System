@@ -24,7 +24,13 @@ To minimize financial risk by accurately identifying high-risk borrowers while m
 
 ## 📂 Dataset
 
-- **Source:** Lending Club Loan Dataset  
+- **Source:** Lending Club Loan Dataset
+- Due to GitHub file size limitations, the full dataset is not stored in this repository.  
+Instead, you can download it from the official Kaggle page:
+
+🔗 **Dataset Link:**  
+https://www.kaggle.com/datasets/imsparsh/lending-club-loan-dataset-2007-2011 
+
 - **Records:** ~40,000 loans  
 - **Target Variable:** `loan_status`  
 
@@ -163,5 +169,6 @@ The Smart Credit Risk Prediction System successfully combines machine learning w
 - Deep learning experimentation  
 
 ---
+
 
 
