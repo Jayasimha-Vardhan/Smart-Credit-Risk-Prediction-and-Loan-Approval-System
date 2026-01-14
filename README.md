@@ -57,7 +57,7 @@ To minimize financial risk by accurately identifying high-risk borrowers while m
 - Python  
 - Pandas, NumPy  
 - Scikit-learn  
-- Matplotlib, Seaborn  
+- Matplotlib
 
 ---
 
@@ -163,4 +163,5 @@ The Smart Credit Risk Prediction System successfully combines machine learning w
 - Deep learning experimentation  
 
 ---
+
 
